@@ -16,12 +16,14 @@ BTC_SPOT = 42551.0
 ETH_BTC = 0.0305
 
 FORECAST = (
-    "ETH closes Dec 6 at 1,210-1,260; I sell rallies into 1,320. The 25% two-day "
-    "cascade from 1,663 broke the range floor at 1,243, and the bounce to 1,341 "
-    "already failed, leaving trapped longs above 1,300 as exit supply. Funding "
-    "near 0% means shorts aren't paying, so there is no squeeze fuel and no bid "
-    "to absorb forced selling. Invalidation: a 4h close above 1,345 reclaims the "
-    "shelf and flips me long toward 1,420."
+    "ETH closes Dec 6 lower, 1,180-1,220; I sell rallies into 1,310-1,340. The "
+    "driver is BTC-led deleveraging, not an ETH story: BTC is down 17% to 42.5k "
+    "while ETH/BTC holds 0.0305, so there is no rotation bid and ETH is pure "
+    "beta. The 1,243 low bounced only to 1,341 and round-tripped to 1,294, "
+    "leaving trapped longs above 1,300 as exit supply. Funding near 0% says "
+    "shorts aren't paying, so there is no squeeze fuel. At 0.0305, a BTC retest "
+    "of 40k maps to ETH 1,220 and 38.7k to 1,180. Invalidation: a 4h close above "
+    "1,345 reclaims the shelf and flips me long toward 1,420."
 )
 
 
